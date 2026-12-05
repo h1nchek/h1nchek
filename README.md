@@ -6,7 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-h1nchek-292a30?style=for-the-badge&logo=github&logoColor=d9b66f)](https://github.com/h1nchek)
 [![YAFM](https://img.shields.io/badge/Featured_project-YAFM-d9b66f?style=for-the-badge&logo=android&logoColor=292a30)](https://github.com/h1nchek/YAFM-module)
-[![Linux](https://img.shields.io/badge/ daily_driver-Linux-292a30?style=for-the-badge&logo=linux&logoColor=d9b66f)](https://www.kernel.org/)
+[![Linux](https://img.shields.io/badge/Linux-daily%20driver-292a30?style=for-the-badge&logo=linux&logoColor=d9b66f)](https://www.kernel.org/)
 
 </div>
 
