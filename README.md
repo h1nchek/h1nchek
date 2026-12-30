@@ -6,7 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-h1nchek-292a30?style=for-the-badge&logo=github&logoColor=d9b66f)](https://github.com/h1nchek)
 [![YAFM](https://img.shields.io/badge/Featured_project-YAFM-d9b66f?style=for-the-badge&logo=android&logoColor=292a30)](https://github.com/h1nchek/YAFM-module)
-[![Linux](https://img.shields.io/badge/Linux-daily%20driver-292a30?style=for-the-badge&logo=linux&logoColor=d9b66f)](https://www.kernel.org/)
+[![Linux](https://img.shields.io/badge/Linux-open%20source-292a30?style=for-the-badge&logo=linux&logoColor=d9b66f)](https://www.kernel.org/)
 
 </div>
 
@@ -43,8 +43,9 @@ A systemless Android font module with a dedicated KernelSU WebUI. It provides fo
 
 | Project | Description | Status |
 |---|---|---|
-| [RichardOS](https://github.com/h1nchek/RichardOS-mojito) | LineageOS-based Android project focused on a custom Material You experience. Experimental ARM64 GSI first; Redmi Note 10 port separately. | In development |
-| [SessionChat](https://github.com/h1nchek/session-chat) | Open-source chat overlay for Roblox sessions, with a Windows client and Android companion. | Early stage |
+| [BlueKitchen](https://github.com/h1nchek/BlueKitchen) | Cross-platform Android ROM inspection and preparation toolkit. | Active development |
+| [devfetch](https://github.com/h1nchek/devfetch) | Terminal dashboard for project and developer activity, written in Go. | v1.0 |
+| [RichardOS](https://github.com/h1nchek/RichardOS-mojito) | Experimental Android GSI and Redmi Note 10 project. | Experimental |
 | [H1nchek Tweaks](https://github.com/h1nchek/h1nchek-tweaks) | Android tweaks and customization experiments. | Available |
 
 ---
@@ -53,13 +54,13 @@ A systemless Android font module with a dedicated KernelSU WebUI. It provides fo
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,android,python,bash,git,github,html,css&theme=dark" alt="Technologies and tools"/>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,android,python,go,bash,git,github,html,css&theme=dark" alt="Technologies and tools"/>
 
 </div>
 
 - **Android:** modules, root customization, ROM development and system UI
 - **Linux:** desktop environments, shell tools and system configuration
-- **Development:** Python, Bash, Git and automation
+- **Development:** Python, Go, Bash, Git and automation
 - **Open source:** documentation, testing, maintenance and release workflows
 
 ---
